@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            padding: 15px;
+            margin: 0;
+        }
+        .contanier{
+            display: flex;
+            flex-direction: column;
+            gap: 1em;
+        }
+        header{
+            background-color: #1e90ff;
+            display: flex;
+            border-radius: 0.5rem;
+            height: 50px;
+            color: white;
+            padding: 25px 20px 0px 20px ;
+            box-shadow: 0 4px 2px #0077ea;
+        }
+        main{
+            display: flex;
+            background-color: #3cb371;
+            padding: 1em;
+            flex-grow: 3;
+            border-radius: 0.5rem;
+            gap: 1em;
+            color: white;
+            padding: 20px 40px;
+            align-content: flex-start;
+            width: 600px;
+            flex-wrap: wrap;
+            box-shadow: 0 4px 2px #2f8d59;
+        }
+        .sidebar{
+            display: flex;
+            background-color: #ff6347;
+            flex-grow: 1;
+            border-radius: 0.5rem;
+            color: white;
+            padding: 1em;
+            box-shadow: 0 4px 2px #e02200;
+            padding-top: 30px;
+            padding-left: 30px;
+        }
+        .content{
+            display: flex;
+            gap: 1em;
+            margin-top: 2em;
+        }
+        .item{
+            background-color: #2f8d59;
+            border-radius: 0.5em;
+            padding: 2rem;
+            box-shadow: 0 4px 2px #226741;
+            justify-content: center;
+            align-items: center;
+            
+        }
+        .item1{
+            display: flex;
+            justify-content: space;
+            align-content: start;
+            flex-wrap: wrap;
+            gap: 1em;
+            margin-top: 40px;
+        }
+        footer{
+            background-color: #4169e1;
+            height: 50px;
+            border-radius: 0.5rem;
+            color: white;
+            display: flex;
+            margin-top: 25px;
+            padding: 25px 20px 0px 20px ;
+            box-shadow: 0 4px 2px #1d44b8;
+        }
+
+    </style>
+</head>
+<body>
+     <div class="container">
+      <header>header</header>    
+      <div class="content">
+        <main>main
+        <div class="item1">
+         <div class="item">item</div>
+         <div class="item">item</div>
+         <div class="item">item</div>
+         <div class="item">item</div>
+         <div class="item">item</div>
+         <div class="item">item</div>
+         <div class="item">item</div>
+         <div class="item">item</div>
+         <div class="item">item</div>
+         <div class="item">item</div>
+         <div class="item">item</div>
+         <div class="item">item</div>
+        </div>
+    </main>  
+    
+        <sidebar class="sidebar">sidebar</sidebar>
+      </div>
+       <footer>footer</footer>
+      </section>
+    </div>
+</body>
+</html>
